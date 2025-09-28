@@ -1,0 +1,83 @@
+/* Nền toàn trang */
+.checkout-body {
+  margin: 0;
+  padding: 0;
+  background: url("../uploads/sport5.jpg") no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+/* Khung form */
+.checkout-container {
+  max-width: 400px;
+  margin: 80px auto;
+  padding: 30px;
+  background: rgba(255,255,255,0.85);
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.checkout-container h2 {
+  margin-bottom: 20px;
+  color: #681313;
+}
+
+/* Các nhóm input */
+.form-group {
+  text-align: left;
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #444;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+.form-group textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+/* Nút submit */
+.btn-submit {
+  width: 100%;
+  padding: 12px;
+  background-color: #2e86de;
+  color: #fff;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.btn-submit:hover {
+  background-color: #1b4f72;
+}
+
+/* Link quay lại */
+header a {
+  display: inline-block;
+  margin: 20px;
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+  background: rgba(0,0,0,0.4);
+  padding: 6px 12px;
+  border-radius: 4px;
+}
+header a:hover {
+  background: rgba(0,0,0,0.6);
+}
